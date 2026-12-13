@@ -1,0 +1,1 @@
+globalThis.MINDTREE_PERSONAL_LOCAL=true;globalThis.MINDTREE_PUBLIC_SITE=true;

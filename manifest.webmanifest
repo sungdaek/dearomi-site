@@ -1,0 +1,13 @@
+{
+  "name": "Dearomi",
+  "short_name": "Dearomi",
+  "description": "(주)마인드트리의 EAP 기반 몸·마음·일상관리 AI 비서",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafb",
+  "theme_color": "#2d628a",
+  "icons": [
+    {"src": "assets/dearomi/dearomi_app_icon_512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/dearomi/dearomi_app_icon_1024.png", "sizes": "1024x1024", "type": "image/png"}
+  ]
+}

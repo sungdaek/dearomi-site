@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dearomi | 몸·마음·일상관리 AI 비서</title>
+<meta name="description" content="Dearomi는 (주)마인드트리가 운영하는 EAP 기반 몸·마음·일상관리 AI 비서입니다.">
+<meta name="theme-color" content="#2d628a">
+<link rel="icon" type="image/png" href="assets/dearomi/dearomi_symbol_transparent_512.png">
+<link rel="apple-touch-icon" href="assets/dearomi/dearomi_app_icon_512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://dearomiai.com/">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side"></aside>
+  <main class="main">
+    <header class="hdr" id="hdr"></header>
+    <div class="scr" id="scr"></div>
+    <nav class="nav" id="nav" aria-label="주 메뉴"></nav>
+  </main>
+  <div id="ov"></div>
+  <div id="auto-announcement" class="auto-announcement" role="status" hidden><span id="auto-announcement-text"></span><button class="btn ghost" data-go="automation">AI건강루틴 알림 확인</button><button class="btn ghost" data-auto="dismiss-banner">닫기</button></div>
+</div>
+<script src="personal-local-config.js"></script>
+<script src="private-backup.js"></script>
+<script src="experts.js"></script>
+<script src="native.js"></script>
+<script src="automation.js"></script>
+<script src="care-client.js"></script>
+<script src="automation-ui.js"></script>
+<script src="personal-care.js"></script>
+<script src="wellness-ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
